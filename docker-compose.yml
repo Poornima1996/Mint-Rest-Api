@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  product-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./products.csv:/app/products.csv
+    environment:
+      - PYTHONPATH=/app
